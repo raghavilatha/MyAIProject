@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="AllExceptRegressionSuite">
+    <test name="AllExceptRegressionTests">
+        <groups>
+            <run>
+                <exclude name="Regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.task3.question1.GroupedTests"/>
+        </classes>
+    </test>
+</suite>
