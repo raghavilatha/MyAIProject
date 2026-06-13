@@ -5,6 +5,10 @@ pipeline {
      tools {
         maven 'Maven3'
     }
+    
+    triggers {
+        cron('H 1 * * *')
+    }
 
     stages {
 		 stage('Check Maven') {
