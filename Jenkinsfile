@@ -8,7 +8,10 @@ pipeline {
     
     triggers {
         cron('H 1 * * *')
+        pollSCM('H/5 * * * *')
     }
+    
+    
 
     stages {
 		 stage('Check Maven') {
